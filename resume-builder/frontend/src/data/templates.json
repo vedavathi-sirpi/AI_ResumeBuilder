@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "modern",
+    "name": "Modern Professional",
+    "description": "Clean layout with prominent header and right-side skills column.",
+    "category": "Professional",
+    "colors": { "background": "#ffffff", "primary": "#111827", "accent": "#e5e7eb" },
+    "atsScore": 92,
+    "recommended": true
+  },
+  {
+    "slug": "executive",
+    "name": "Executive",
+    "description": "Formal typographic style optimized for senior roles.",
+    "category": "Executive",
+    "colors": { "background": "#ffffff", "primary": "#0f172a", "accent": "#c7d2fe" },
+    "atsScore": 88,
+    "recommended": true
+  },
+  {
+    "slug": "minimal",
+    "name": "Minimal",
+    "description": "Two-column minimal layout focused on readability.",
+    "category": "Minimal",
+    "colors": { "background": "#ffffff", "primary": "#111827", "accent": "#f3f4f6" },
+    "atsScore": 95
+  },
+  {
+    "slug": "creative",
+    "name": "Creative",
+    "description": "Color accents and bold header for designers.",
+    "category": "Creative",
+    "colors": { "background": "#ffffff", "primary": "#111827", "accent": "#7c3aed" },
+    "atsScore": 76
+  },
+  {
+    "slug": "corporate",
+    "name": "Corporate",
+    "description": "Conservative layout for traditional industries.",
+    "category": "Corporate",
+    "colors": { "background": "#ffffff", "primary": "#111827", "accent": "#e6f0ff" },
+    "atsScore": 94
+  },
+  {
+    "slug": "tech",
+    "name": "Tech Professional",
+    "description": "Skill-forward layout with tag-based skills display.",
+    "category": "Technical",
+    "colors": { "background": "#ffffff", "primary": "#0f172a", "accent": "#059669" },
+    "atsScore": 90
+  }
+]

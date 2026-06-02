@@ -1,0 +1,27 @@
+/* Form inputs (missing previously) */
+.input { @apply input-base; }
+.textarea { @apply input-base min-h-[90px] p-3; }
+
+/* Paper inner layout */
+.paper-inner { display: grid; grid-template-columns: 1fr 260px; gap: 20px; }
+.paper-side { border-left: 1px dashed rgba(0,0,0,0.04); }
+.paper-main { }
+
+/* Template layout variants */
+.tpl-minimal .paper-inner { grid-template-columns: 1fr 220px; }
+.tpl-minimal .paper-side { order:2; }
+
+.tpl-modern .paper-inner { grid-template-columns: 1fr 260px; }
+
+.tpl-executive .paper-inner { grid-template-columns: 1fr 240px; }
+.tpl-executive .header-name { font-family: Georgia, serif; font-size:26px; color:#0f172a; }
+
+.tpl-creative .paper { padding: 28px; }
+.tpl-creative .header-name { color: #7c3aed; font-weight:900; }
+.tpl-creative .paper-inner { grid-template-columns: 1fr; }
+.tpl-creative .paper-side { display:flex; gap:8px; margin-top:12px; }
+
+.tpl-corporate .paper-inner { grid-template-columns: 1fr 200px; }
+.tpl-corporate .paper-side { border-left: none; border-right: 1px dashed rgba(0,0,0,0.04); }
+
+.tpl-tech .section-title::after { content: ''; display:block; width:36px; height:3px; background:#059669; margin-top:6px; border-radius:3px; }
