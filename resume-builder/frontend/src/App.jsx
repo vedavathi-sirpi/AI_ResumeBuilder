@@ -16,6 +16,7 @@ import NotFoundPage from './pages/NotFoundPage';
 
 // Components
 import PrivateRoute from './components/PrivateRoute';
+import RefreshRedirect from './components/RefreshRedirect';
 import Header from './components/Header';
 import Footer from './components/Footer';
 
@@ -37,6 +38,7 @@ export default function App() {
     <BrowserRouter>
       <div className="flex flex-col min-h-screen">
         <Header />
+        <RefreshRedirect />
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<LandingPage />} />

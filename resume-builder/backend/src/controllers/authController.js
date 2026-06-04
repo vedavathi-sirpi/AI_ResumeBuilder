@@ -1,4 +1,5 @@
 import User from '../models/User.js';
+import jwt from 'jsonwebtoken';
 import { generateTokens, hashPassword, comparePasswords, generateResetToken } from '../utils/auth.js';
 import { ApiError } from '../middleware/errorHandler.js';
 import transporter from '../config/email.js';
